@@ -1,0 +1,17 @@
+# Copy to config/application-local.yaml and replace the placeholders.
+# Run from the project root with the local Spring profile.
+# This template contains no real credentials.
+spring:
+  datasource:
+    username: root
+    password: "replace-with-your-local-mysql-password"
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    password: ""
+    database: 0
+
+# Use debug only for local learning: the original SMS demo logs its code.
+logging:
+  level:
+    com.hmdp: debug
