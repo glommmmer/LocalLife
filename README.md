@@ -1,4 +1,4 @@
-# LocalLife — 本地生活点评与优惠券平台
+<div align="center"> # LocalLife — 本地生活点评与优惠券平台 </div>
 <div align="center">
   <h1>LocalLife</h1>
   <p>本地生活点评与优惠券平台</p>
